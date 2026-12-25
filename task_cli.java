@@ -7,7 +7,7 @@ public class task_cli {
 
     static Path filePath = Path.of("tasks.json");
 
-    public static void main(String[] args) {
+    public static void task_cli(String[] args) {
 
         List<Task> Tasks = new ArrayList<>();
 
@@ -194,12 +194,12 @@ public class task_cli {
                               help                         Show this help menu
 
                             Examples:
-                              java main add "Buy groceries"
-                              java main update 1 "Buy groceries and cook dinner"
-                              java main mark-in-progress 1
-                              java main mark-done 1
-                              java main list done
-                              java main delete 1
+                              java task_cli add "Buy groceries"
+                              java task_cli update 1 "Buy groceries and cook dinner"
+                              java task_cli mark-in-progress 1
+                              java task_cli mark-done 1
+                              java task_cli list done
+                              java task_cli delete 1
                             """);
                     break;
                 
