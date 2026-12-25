@@ -2,7 +2,9 @@
 
 A lightweight command-line application built in Java to manage tasks and track progress directly from the terminal. Tasks are persisted locally in a `tasks.json` file.
 
-> Project idea from [roadmap.sh — Task Tracker](https://roadmap.sh/projects/task-tracker).
+## Project Reference
+Built as a solution for the Task Tracker CLI project on roadmap.sh:
+https://roadmap.sh/projects/task-tracker
 
 ## Features
 - **Add** new tasks with automatic ID **assignment** and timestamps
